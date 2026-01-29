@@ -38,3 +38,14 @@ probability compared to baseline models.
 ## How to Run
 1. Clone the repository
 2. Install required libraries
+
+## Dataset
+The dataset used in this project is large (over 1 GB) and exceeds GitHub’s file size limits.
+Therefore, the complete dataset is not stored directly in this repository.
+
+For project review purposes, the dataset has been shared via Google Drive:
+<https://drive.google.com/drive/folders/1jkGV58nn06_3m4J8kC5U51Ss9CyiH3Lf?usp=drive_link>
+
+The dataset was provided by the institute and is intended strictly for academic
+and evaluation purposes.
+
